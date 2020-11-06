@@ -25,4 +25,13 @@ Explain the exercices to window forms events:
 
 * KeyDown: It occurs when we press any key on the keyboard on a component. For example, when we press a key in a text box.
 * KeyPress: It occurs when we press a character key on the keyboard in a component. For example, when we press a key in a textbox.
-* KeyUp:
+* KeyUp: It occurs when we release a key from the keyboard in a component. For example, when we press a key in a text box.
+
+> Mouse
+
+* MouseDown: Occurs when any mouse button is pressed while the pointer is over the component. For instance, MouseDown to Button.
+* MouseEnter: Occurs when the mouse pointer enters on the component. For instance, MouseEnter on a image.
+* MouseHover: It occurs when the mouse pointer passes over the component and an action occurs. For example, MouseHover on a hyperlink.
+* MouseLeave: It occurs when the mouse pointer is no longer over the element. For example, MouseLeave an image.
+* MouseMove: Occurs when the mouse pointer moves while over in a element. For instance, MouseMove in a image.
+* MouseUp: Occurs when any mouse button is released over un element. For instance MouseUp in a image.
