@@ -1,0 +1,3 @@
+2. What’s the difference between ‘Click’ and ‘MouseClick’?
+
+The Click event passes an EventArgs to its event handler, so it only indicates that a click has occurred. However, the MouseClick event will not be raised if the click is caused by action other than that of the mouse, such as pressing the ENTER key. If need more specific mouse information (button, number of clicks, wheel rotation, or location), use the MouseClick event.
